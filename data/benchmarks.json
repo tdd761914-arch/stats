@@ -103579,5 +103579,158 @@
         }
       }
     }
+  },
+  {
+    "schema": 1,
+    "status": "ok",
+    "generated_at": "2026-12-02T15:13:11.107545Z",
+    "repositories": {
+      "trbotapi": {
+        "name": "tdd761914-arch/TRBotApi",
+        "sha": "34bfec12ad6180a00b872b4a699814a15c7d6baa"
+      },
+      "official": {
+        "name": "tdlib/telegram-bot-api",
+        "sha": "5df614c91dab8662cfbb24a501ec89949fdcfebb"
+      }
+    },
+    "runner": {
+      "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+      "python": "3.14.4"
+    },
+    "samples_per_method": 5,
+    "test_dc": "149.154.167.40:80",
+    "artifact": {
+      "trbotapi_release_binary_bytes": 1391920,
+      "official_release_binary_bytes": 49427096
+    },
+    "bots": {
+      "5001248621": {
+        "id": "5001248621",
+        "official_get_me": {
+          "samples": 5,
+          "successes": 5,
+          "success_rate": 1.0,
+          "mean_ms": 0.258,
+          "p50_ms": 0.242,
+          "p95_ms": 0.268,
+          "min_ms": 0.234,
+          "max_ms": 0.307,
+          "last_error_code": null
+        },
+        "trbotapi_get_me": {
+          "samples": 5,
+          "successes": 5,
+          "success_rate": 1.0,
+          "mean_ms": 0.252,
+          "p50_ms": 0.24,
+          "p95_ms": 0.252,
+          "min_ms": 0.228,
+          "max_ms": 0.309,
+          "last_error_code": null
+        },
+        "official_chat_action": {
+          "samples": 1,
+          "successes": 1,
+          "success_rate": 1.0,
+          "mean_ms": 289.617,
+          "p50_ms": 289.617,
+          "p95_ms": 289.617,
+          "min_ms": 289.617,
+          "max_ms": 289.617,
+          "last_error_code": null
+        },
+        "trbotapi_chat_action": {
+          "samples": 1,
+          "successes": 0,
+          "success_rate": 0.0,
+          "mean_ms": 0.913,
+          "p50_ms": 0.913,
+          "p95_ms": 0.913,
+          "min_ms": 0.913,
+          "max_ms": 0.913,
+          "last_error_code": 400
+        },
+        "official_memory": {
+          "rss_start_kib": 41748,
+          "rss_after_kib": 43388,
+          "hwm_kib": 43388,
+          "pss_kib": 24515,
+          "vmsize_kib": 958772,
+          "threads": 12
+        },
+        "trbotapi_memory": {
+          "rss_start_kib": 3848,
+          "rss_after_kib": 5120,
+          "hwm_kib": 5120,
+          "pss_kib": 2907,
+          "vmsize_kib": 71940,
+          "threads": 2
+        }
+      },
+      "5001783103": {
+        "id": "5001783103",
+        "official_get_me": {
+          "samples": 5,
+          "successes": 5,
+          "success_rate": 1.0,
+          "mean_ms": 0.261,
+          "p50_ms": 0.245,
+          "p95_ms": 0.253,
+          "min_ms": 0.23,
+          "max_ms": 0.343,
+          "last_error_code": null
+        },
+        "trbotapi_get_me": {
+          "samples": 5,
+          "successes": 5,
+          "success_rate": 1.0,
+          "mean_ms": 0.236,
+          "p50_ms": 0.208,
+          "p95_ms": 0.252,
+          "min_ms": 0.194,
+          "max_ms": 0.321,
+          "last_error_code": null
+        },
+        "official_chat_action": {
+          "samples": 1,
+          "successes": 1,
+          "success_rate": 1.0,
+          "mean_ms": 288.78,
+          "p50_ms": 288.78,
+          "p95_ms": 288.78,
+          "min_ms": 288.78,
+          "max_ms": 288.78,
+          "last_error_code": null
+        },
+        "trbotapi_chat_action": {
+          "samples": 1,
+          "successes": 0,
+          "success_rate": 0.0,
+          "mean_ms": 0.933,
+          "p50_ms": 0.933,
+          "p95_ms": 0.933,
+          "min_ms": 0.933,
+          "max_ms": 0.933,
+          "last_error_code": 400
+        },
+        "official_memory": {
+          "rss_start_kib": 41584,
+          "rss_after_kib": 43348,
+          "hwm_kib": 43348,
+          "pss_kib": 23776,
+          "vmsize_kib": 958772,
+          "threads": 12
+        },
+        "trbotapi_memory": {
+          "rss_start_kib": 3848,
+          "rss_after_kib": 5116,
+          "hwm_kib": 5116,
+          "pss_kib": 2873,
+          "vmsize_kib": 71940,
+          "threads": 2
+        }
+      }
+    }
   }
 ]
